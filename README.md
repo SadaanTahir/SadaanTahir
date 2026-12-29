@@ -4,7 +4,7 @@ M.Sc. Computer Science (Autonomous Systems) at the University of Stuttgart. B.Sc
 
 I work on autonomous robots: drones, computer vision and navigation.
 
-**Open to robotics internships and HiWi jobs around Stuttgart.**
+**Open to robotics internships and HiWi jobs in Germany.**
 
 [LinkedIn](https://www.linkedin.com/in/sadaan-tahir-531997290/)
 
